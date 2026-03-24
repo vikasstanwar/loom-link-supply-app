@@ -1,0 +1,21 @@
+{
+  "name": "loomlink-supply-app",
+  "version": "1.0.0",
+  "description": "LoomLink Supply native app",
+  "dependencies": {
+    "@capacitor/android": "^8.2.0",
+    "@capacitor/app": "^8.0.1",
+    "@capacitor/cli": "^8.2.0",
+    "@capacitor/core": "^8.2.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^6.0.2"
+  },
+  "scripts": {
+    "build": "mkdir -p dist && echo '<html><body>LoomLink Supply</body></html>' > dist/index.html",
+    "sync": "cap sync android",
+    "test": "cd android && ./gradlew :app:testDebugUnitTest",
+    "assemble": "cd android && ./gradlew :app:assembleDebug"
+  }
+}
